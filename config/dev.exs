@@ -3,9 +3,9 @@ import Config
 # Configure your database
 config :contest_server, ContestServer.Repo,
   username: "postgres",
-  password: "postgres",
+  password: "password",
   hostname: "localhost",
-  database: "contest_server_dev",
+  database: "contest",
   stacktrace: true,
   show_sensitive_data_on_connection_error: true,
   pool_size: 10

@@ -29,7 +29,7 @@ config :contest_server, ContestServerWeb.Endpoint,
 #
 # For production it's recommended to configure a different adapter
 # at the `config/runtime.exs`.
-config :contest_server, ContestServer.Mailer, adapter: Swoosh.Adapters.Local
+# config :contest_server, ContestServer.Mailer, adapter: Swoosh.Adapters.Local
 
 # Configures Elixir's Logger
 config :logger, :console,
