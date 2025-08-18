@@ -7,6 +7,8 @@ defmodule ContestServerWeb.Router do
 
   scope "/api", ContestServerWeb do
     pipe_through :api
+
+    resources "/contests", ContestController, only: [:index, :show]
   end
 
   # Enable LiveDashboard and Swoosh mailbox preview in development
